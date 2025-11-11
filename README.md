@@ -1,7 +1,7 @@
 # 🧠 Traitement d'Images avec Java 2D
 
 **Projet académique – Vision Artificielle**  
-Préparé par **Youva BELKESSA** et **Salim MABED**  
+Préparé par **AMINE BELKESSA** et **Salim MABED**  
 Encadré par **M. Soualah**
 
 ---
