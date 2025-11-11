@@ -100,7 +100,7 @@ L’application s’ouvrira avec une **interface graphique Swing** où tu peux :
 ---
 
 ## 👨‍💻 Auteurs
-- **Youva BELKESSA**  
+- **AMINE BELKESSA**  
 - **Salim MABED**
 
 Université : *Faculté du Génie Électrique et Informatique – Département Informatique*  
